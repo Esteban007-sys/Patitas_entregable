@@ -1,0 +1,14 @@
+{
+  "name": "patitas-motor-turnos",
+  "version": "1.0.0",
+  "description": "Motor de turnos, historiales clinicos y catalogo recursivo para veterinaria Patitas (Algoritmia 2 - Semana 2)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "simulate": "node src/index.js",
+    "test": "node tests/patitas.test.js"
+  },
+  "author": "Esteban Zapata (Esteban007-sys)",
+  "license": "MIT"
+}
